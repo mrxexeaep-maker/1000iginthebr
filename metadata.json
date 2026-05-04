@@ -1,0 +1,12 @@
+{
+  "name": "FollowInsta",
+  "description": "A feature-rich Instagram clone with real-time feed, stories, user profiles, and photo sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "social_networking",
+    "photo_sharing"
+  ]
+}
